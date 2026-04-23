@@ -1,0 +1,21 @@
+{
+  "features": [
+    "price",
+    "promo_active",
+    "dow",
+    "month",
+    "day",
+    "quarter",
+    "is_weekend",
+    "lag_1",
+    "lag_7",
+    "roll_mean_7",
+    "roll_mean_14",
+    "prod_burger",
+    "prod_pizza",
+    "prod_salad",
+    "meteo_cloudy",
+    "meteo_rainy",
+    "meteo_sunny"
+  ]
+}
